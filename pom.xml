@@ -7,7 +7,7 @@
 	<packaging>war</packaging>
 
 	<properties>
-		<vaadin.version>7.4.6</vaadin.version>
+		<vaadin.version>7.7.55</vaadin.version>
 		<vaadin.maven.version>7.4.6</vaadin.maven.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<snapshot.repository.url>http://oss.sonatype.org/content/repositories/vaadin-snapshots/</snapshot.repository.url>
@@ -40,7 +40,7 @@
 		<dependency>
 			<groupId>org.json</groupId>
 			<artifactId>json</artifactId>
-			<version>20141113</version>
+			<version>20260719</version>
 		</dependency>
 		<dependency>
 			<groupId>com.vaadin</groupId>
@@ -85,7 +85,7 @@
 		<dependency>
 			<groupId>commons-io</groupId>
 			<artifactId>commons-io</artifactId>
-			<version>2.4</version>
+			<version>2.14.0</version>
 		</dependency>
 		<dependency>
 			<groupId>com.vaadin</groupId>
